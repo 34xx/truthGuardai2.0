@@ -1,0 +1,19 @@
+{
+  "model_name": "PassiveAggressiveClassifier",
+  "accuracy": 99.78,
+  "max_features": 50000,
+  "ngram_range": [
+    1,
+    2
+  ],
+  "all_results": {
+    "PassiveAggressiveClassifier": {
+      "accuracy": 99.78,
+      "time": 0.21
+    },
+    "LogisticRegression": {
+      "accuracy": 99.53,
+      "time": 0.35
+    }
+  }
+}

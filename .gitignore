@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Flask session
+.flaskenv
+
+# Log files
+*.log
+
+# Streamlit config (optional, ignore if exist)
+.streamlit/
